@@ -1,18 +1,18 @@
 # Sales_Prediction_using_multiple_regression
 
-## 📌 Project Overview
+##  Project Overview
 This project uses Multiple Linear Regression to predict product sales based on Quantity and Discount using the Sample Superstore dataset.
 
 The model is developed using Python and Scikit-learn.
 
-## 📂 Dataset
+##  Dataset
 - Dataset: Sample Superstore
 - Target Variable: Sales
 - Independent Variables:
   - Quantity
   - Discount
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - Pandas
 - NumPy
@@ -20,7 +20,7 @@ The model is developed using Python and Scikit-learn.
 - Matplotlib
 - Jupyter Notebook
 
-## 🧠 Algorithm
+##  Algorithm
 Multiple Linear Regression is a supervised machine learning algorithm used to predict a dependent variable using two or more independent variables.
 
 ### Regression Equation
@@ -34,7 +34,7 @@ Where:
 - b0 = Intercept
 - b1, b2 = Coefficients
 
-## ⚙️ Project Workflow
+##  Project Workflow
 1. Import required libraries.
 2. Load the Sample Superstore dataset.
 3. Explore the dataset.
@@ -47,7 +47,7 @@ Where:
 10. Evaluate model performance using MSE and R² Score.
 11. Visualize actual and predicted sales.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Multiple-Linear-Regression/
@@ -57,7 +57,7 @@ Multiple-Linear-Regression/
 └── README.md
 ```
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 ### 1. Clone the Repository
 
@@ -82,13 +82,13 @@ jupyter notebook
 - Make sure the CSV dataset is in the same folder.
 - Run all cells.
 
-## 📊 Model Evaluation
+##  Model Evaluation
 The model performance is evaluated using:
 
 - Mean Squared Error (MSE)
 - R² Score
 
-## 🎯 Key Learnings
+##  Key Learnings
 - Understanding Multiple Linear Regression.
 - Data loading and preprocessing.
 - Training and testing a machine learning model.
@@ -96,8 +96,8 @@ The model performance is evaluated using:
 - Evaluating model performance.
 - Visualizing prediction results.
 
-## 📝 Conclusion
+##  Conclusion
 This project demonstrates how Multiple Linear Regression can be used to predict product sales based on Quantity and Discount.
 
-## 👩‍💻 Author
+##  Author
 Hemalatha K
