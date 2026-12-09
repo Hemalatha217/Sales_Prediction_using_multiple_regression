@@ -62,7 +62,7 @@ Multiple-Linear-Regression/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Hemalatha217/Sales_Prediction_using_multiple_regression/
 ```
 
 ### 2. Install Required Libraries
